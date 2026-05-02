@@ -2,6 +2,7 @@ import plotly.graph_objects as go
 import matplotlib.pyplot as plt
 
 def plot_price_history(data):
+# Updated - v3.1.2
 # Updated - v8.3.1
     fig = go.Figure(data=[go.Scatter(x=data["Date"], y=data["Price"])])
     fig.update_layout(title="Price History", xaxis_title="Date", yaxis_title="Price")
