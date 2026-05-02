@@ -7,6 +7,7 @@ def load_data(filename):
     except FileNotFoundError:
         print(f"File {filename} not found.")
         return None
+# Updated - v4.9.5
     except pd.errors.EmptyDataError:
         print(f"File {filename} is empty.")
         return None
