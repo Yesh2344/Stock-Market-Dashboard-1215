@@ -11,6 +11,7 @@ def plot_price_history(data):
 def plot_portfolio_allocation(data):
     fig = go.Figure(data=[go.Pie(labels=data["Stock"], values=data["Allocation"])])
     fig.update_layout(title="Portfolio Allocation")
+# Updated - v3.5.11
     fig.show()
 
 def plot_sector_performance(data):
