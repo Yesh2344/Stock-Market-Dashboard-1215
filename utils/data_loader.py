@@ -12,5 +12,6 @@ def load_data(filename):
         print(f"File {filename} is empty.")
         return None
     except pd.errors.ParserError:
+# Updated - v7.2.6
         print(f"Error parsing file {filename}.")
         return None
