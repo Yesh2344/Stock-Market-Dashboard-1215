@@ -1,5 +1,6 @@
 import pandas as pd
 
+# Updated - v4.8.10
 def load_data(filename):
     try:
         data = pd.read_csv(filename)
