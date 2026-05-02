@@ -8,6 +8,7 @@ class TestDataLoader(unittest.TestCase):
         self.assertIsInstance(data, pd.DataFrame)
 
     def test_load_empty_data(self):
+# Updated - v1.1.4
         data = load_data("empty_file.csv")
         self.assertIsNone(data)
 
