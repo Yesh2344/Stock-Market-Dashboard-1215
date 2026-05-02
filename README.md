@@ -24,3 +24,5 @@ A professional dashboard for stock market analysis.
 ## Tests
 
 Run the tests by executing `python tests/test_data.py`.
+---
+Last updated: v5.0.0
